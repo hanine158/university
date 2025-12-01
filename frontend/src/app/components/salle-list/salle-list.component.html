@@ -1,0 +1,21 @@
+<h2>Liste des Salles</h2>
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nom</th>
+      <th>Capacité</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let salle of salles">
+      <td>{{ salle.id }}</td>
+      <td>{{ salle.nom }}</td>
+      <td>{{ salle.capacite }}</td>
+      <td>
+        <button (click)="deleteSalle(salle.id)">Supprimer</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

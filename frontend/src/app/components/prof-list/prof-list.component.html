@@ -1,0 +1,20 @@
+<h2>Liste des Professeurs</h2>
+
+<table class="table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nom</th>
+      <th>Prénom</th>
+      <th>Email</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let prof of profs">
+      <td>{{ prof.id }}</td>
+      <td>{{ prof.nom }}</td>
+      <td>{{ prof.prenom }}</td>
+      <td>{{ prof.email }}</td>
+    </tr>
+  </tbody>
+</table>

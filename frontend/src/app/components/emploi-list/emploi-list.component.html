@@ -1,0 +1,25 @@
+<h2>Liste des Emplois</h2>
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Jour</th>
+      <th>Heure</th>
+      <th>Cours</th>
+      <th>Salle</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let emploi of emplois">
+      <td>{{ emploi.id }}</td>
+      <td>{{ emploi.jour }}</td>
+      <td>{{ emploi.heure }}</td>
+      <td>{{ emploi.cours_nom }}</td>
+      <td>{{ emploi.salle_nom }}</td>
+      <td>
+        <button (click)="deleteEmploi(emploi.id)">Supprimer</button>
+      </td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,16 @@
+<div class="app-container">
+  <header>
+    <h1>{{ title }}</h1>
+    <nav>
+      <a routerLink="/profs" routerLinkActive="active">Professeurs</a>
+      <a routerLink="/etudiants" routerLinkActive="active">Étudiants</a>
+      <a routerLink="/salles" routerLinkActive="active">Salles</a>
+      <a routerLink="/cours" routerLinkActive="active">Cours</a>
+      <a routerLink="/emplois" routerLinkActive="active">Emplois</a>
+    </nav>
+  </header>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+</div>

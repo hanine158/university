@@ -1,0 +1,21 @@
+<h2>Liste des Cours</h2>
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Nom</th>
+      <th>Professeur</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let cours of coursList">
+      <td>{{ cours.id }}</td>
+      <td>{{ cours.nom }}</td>
+      <td>{{ cours.prof_nom }}</td>
+      <td>
+        <button (click)="deleteCours(cours.id)">Supprimer</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
